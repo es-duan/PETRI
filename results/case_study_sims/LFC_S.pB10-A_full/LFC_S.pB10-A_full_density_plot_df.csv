@@ -1088,8 +1088,8 @@
 121157,173,1,tselect,A1,0,rifR,Ancestor,Ancestor
 121158,173,1,tselect,M1,0,rifR,Mutant,Mutant
 121159,173,1,tselect,F1,0,rifR,Plasmid-free,Plasmid-free
-121160,173,1,tselect,A2,1.54501369969495,nalR,Ancestor,Ancestor
-121161,173,1,tselect,M2,560.594109162801,nalR,Mutant,Mutant
+121160,173,1,tselect,A2,0,nalR,Ancestor,Ancestor
+121161,173,1,tselect,M2,112.11882183256,nalR,Mutant,Mutant
 121162,173,1,tselect,F2,0,nalR,Plasmid-free,Plasmid-free
 121164,245,1,tselect,A1,0,rifR,Ancestor,Ancestor
 121165,245,1,tselect,M1,0,rifR,Mutant,Mutant
@@ -2190,7 +2190,7 @@
 242331,418,2,conj,M2,285390182.173241,nalR,Mutant,Mutant
 242332,418,2,conj,F2,0,nalR,Plasmid-free,Plasmid-free
 242334,418,2,tselect,A1,0,rifR,Ancestor,Ancestor
-242335,418,2,tselect,M1,560.622479800077,rifR,Mutant,Mutant
+242335,418,2,tselect,M1,112.124495960015,rifR,Mutant,Mutant
 242336,418,2,tselect,F1,0,rifR,Plasmid-free,Plasmid-free
 242337,418,2,tselect,A2,0,nalR,Ancestor,Ancestor
 242338,418,2,tselect,M2,0,nalR,Mutant,Mutant

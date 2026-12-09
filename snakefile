@@ -65,11 +65,11 @@ plot_points = {
 
 rule all:
   input:
-    expand("results/parameter_sweeps/{psweep}/{psweep}_inv_change_strain_plot.pdf", psweep = PSWEEPS),
-    expand("results/parameter_sweeps/{psweep_crop}/{psweep_crop}_inv_change_plot2_crop.rds", psweep_crop = PSWEEPS_crop),
+    # expand("results/parameter_sweeps/{psweep}/{psweep}_inv_change_strain_plot.pdf", psweep = PSWEEPS),
+    # expand("results/parameter_sweeps/{psweep_crop}/{psweep_crop}_inv_change_plot2_crop.rds", psweep_crop = PSWEEPS_crop),
     # expand("results/case_study_sims/{treatment}/{treatment}_density_plot.pdf", treatment = TREATMENTS),
     "results/phenotyping/growth_rate/OD/growthrate_av.pdf",
-#    "figures/panels/fig1_axes.pdf",
+    "figures/panels/fig1_axes.pdf",
     "figures/panels/fig2bc_criterion.pdf",
     "figures/panels/fig3b_phenotyping.pdf",
     "figures/fig4_DG_invasion.pdf",
@@ -80,7 +80,8 @@ rule all:
     "figures/figS2_psweep_ns.pdf",
     "figures/figS3_DGsweeps.pdf",
     "figures/figS4_copA_sim.pdf",
-    "figures/fig_Dim_psweeps.pdf"
+    "figures/fig_Dim_psweeps.pdf",
+    "figures/rfig_Dim_dilution.pdf"
 
 # Download cran packages
 rule setup_r_environment:
@@ -703,4 +704,17 @@ rule fig_Dim:
   shell:
     """
     Rscript src/fig_Dim_psweeps.R 
+    """
+
+# Define rule for generating review fig: Dim dilution comparison in 90 treatment
+rule fig_Dim_dil:
+  input:
+    "src/rfig_Dim_dilution.R",
+    "figures/panels/Dim_psweep90.rds",
+    "figures/panels/Dim_psweep90d.rds"
+  output:
+    "figures/rfig_Dim_dilution.pdf"
+  shell:
+    """
+    Rscript src/rfig_Dim_dilution.R 
     """

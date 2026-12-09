@@ -31,7 +31,7 @@ Timestep,1.00E-02
 Cycles,2
 Volume,5
 Colony_selection,volume
-T_volume,0.5
+T_volume,0.1
 Colony_bottleneck,50
 Protocol,"growth,conjugation,transconjugant_selection"
 Protocol_phases,"7,1,1"
