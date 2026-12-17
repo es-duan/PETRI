@@ -1,0 +1,9 @@
+Cycle,Phase,Time,Genotype,Frequency
+1,conj,0,Ancestor,0.009900990099009901
+1,conj,0,Mutant,0.9900990099009901
+1,conj,5,Ancestor,0.35162051530128785
+1,conj,5,Mutant,0.6483794846987122
+1,tselect,5,Ancestor,0.3516205153012879
+1,tselect,5,Mutant,0.6483794846987122
+1,tselect,77,Ancestor,0.47474700187699403
+1,tselect,77,Mutant,0.525252998123006

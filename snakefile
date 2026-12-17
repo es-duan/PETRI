@@ -81,7 +81,8 @@ rule all:
     "figures/figS3_DGsweeps.pdf",
     "figures/figS4_copA_sim.pdf",
     "figures/fig_Dim_psweeps.pdf",
-    "figures/rfig_Dim_dilution.pdf"
+    "figures/rfig_Dim_dilution.pdf",
+    "results/case_study_sims/HFCe_S.pB10/HFCe_S.pB10_density_plot.rds"
 
 # Download cran packages
 rule setup_r_environment:
